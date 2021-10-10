@@ -1,1 +1,1 @@
-# hello[配置git与github](https://github.com/Dragon-zl/workspace/wiki/Linux%E5%90%8E%E5%8F%B0/_edit)
+[配置git与github](https://github.com/Dragon-zl/workspace/wiki/Linux%E5%90%8E%E5%8F%B0/_edit)
